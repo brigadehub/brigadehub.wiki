@@ -18,21 +18,20 @@ here is another great tutorial for complete beginners - [Getting Started With No
 Getting Started
 ---------------
 
-The easiest way to get started is to mirror the repository:
-
-[![mirror this repo](http://mirror.therebelrobot.com/badge-large.svg)](http://mirror.therebelrobot.com/?source=sfbrigade/brigadehub)
-
-or clone it:
+The easiest way to get started is to clone the repo:
 
 ```bash
 # Get the latest snapshot
-git clone --depth=1 https://github.com/sfbrigade/brigadehub.git myproject
+git clone https://github.com/sfbrigade/brigadehub.git
 
 # Change directory
-cd myproject
+cd brigadehub
 
 # Install NPM dependencies
 npm install
+
+# If needed, start mongodb in a separate tab
+mongod
 
 node app.js
 ```
