@@ -12,7 +12,7 @@ Prerequisites
 - [MongoDB](https://www.mongodb.org/downloads)
   - <img src="http://deluge-torrent.org/images/apple-logo.gif" height="17">&nbsp;**Mac OS X:** `brew install mongodb`
 - [Node.js](http://nodejs.org) v4.x.x (Easiest install is via [NVM](https://github.com/creationix/nvm))
-  - Uninstall any previously installed Node versions 
+  - Uninstall any previously installed Node versions (if you don't already have `nvm` installed)
   - `curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash && echo 'export NVM_DIR="$HOME/.nvm"' >> $HOME/.bashrc && echo '[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh" # This loads nvm' >> $HOME/.bashrc && . $HOME/.bashrc && nvm install 4 && nvm alias default 4 && nvm use 4`
 
 
