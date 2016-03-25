@@ -6,7 +6,7 @@ pre-alpha versioning: `0.x.x`
 
 1:1 feature parity with the current CfSF website. We build it as a replica, using the tools we have and implementing the appropriate content-management systems to maintain it as it is, but using the new auth and adding an admin backend. This will take the load off the W&T team for updating the content of the website, and at the very least, will be a good standalone application in its own right. Architecture should be built with additional features in mind, but focused on current website functionality. During this time, we should also be reaching out to other brigades, and seeing *what it would take to entice them* to make the move to brigadehub, and start adding those features to the next iteration enhancements.
 
-The scope/goal for this release would be to replace the current CfSF website fulltime. Timeline currently is April 21st (refer [milestones](https://github.com/sfbrigade/brigadehub/milestones)
+The scope/goal for this release would be to replace the current CfSF website fulltime. Timeline currently is April 21st (refer [milestones](https://github.com/sfbrigade/brigadehub/milestones))
 
 versioning: `1.x.x-alpha`, `1.x.x-alpha.x`, etc. (following [semver](http://semver.org/))
 
