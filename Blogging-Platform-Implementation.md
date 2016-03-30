@@ -1,6 +1,6 @@
 # About
 
-This document describes the overall design and implementation of the features related to blogging. The documentation is structured as a sequence of features grouped by URI - moving from the front end user interaction to a rough sketch of the back end logic. It is not meant to be overly verbose but an instead a light introduction to the feature set as it may be outdated soon due to rapid development.
+This document describes the overall design and implementation of the features related to blogging. The documentation is structured as a sequence of features grouped by URI - moving from the front end user interaction to a rough sketch of the back end logic. It is not meant to be overly verbose but instead a light introduction to the feature set as it may be outdated soon due to rapid development.
 
 Up to date as of `0.1.0`.
 
