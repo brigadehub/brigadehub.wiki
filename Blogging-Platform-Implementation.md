@@ -34,7 +34,7 @@ Covered resources:
 * GET `/blog/new`
 * POST `/blog/new`
 
-![New Blog Page](i.imgur.com/JixxnA0.png)
+![New Blog Page](http://i.imgur.com/JixxnA0.png)
 
 The front end for blogs includes two JavaScript libraries: [simplemde](https://github.com/NextStepWebs/simplemde-markdown-editor), an editor, and [showdown](https://github.com/showdownjs/showdown), a markdown parser. Simplemde is a complete package that includes spell checking, macro buttons, full screen editing, and preview functionality. The preview is handled by showdown as it will parse the written markdown and generate html to display.
 
