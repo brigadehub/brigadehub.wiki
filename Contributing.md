@@ -1,6 +1,3 @@
-Contributing
-------------
-
 #### Before starting
 
 - Have the application [installed](https://github.com/sfbrigade/brigadehub/wiki/Development-Install) and running locally on your machine
