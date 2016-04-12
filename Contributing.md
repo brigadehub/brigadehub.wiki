@@ -7,15 +7,7 @@
 
 #### When you are ready to start
 
-This application has a lot of moving parts, and we're working hard to make sure those parts are fitting together nicely. In whole, the Alpha version of brigadehub that we're shooting for has 7 main parts:
-
-- Landing page
-- Events list
-- Projects list
-- Individual Project Profiles
-- Blog list
-- Individual Blog Posts
-- Contact/About
+This application has a lot of moving parts, and we're working hard to make sure those parts are fitting together nicely. If you have any questions, please don't hesitate to ask.
 
 If an issue is already assigned to someone, please make sure to check in with them either on slack or here on github before working on that, so as to prevent duplication of efforts.
 
