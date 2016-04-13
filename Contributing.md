@@ -1,3 +1,74 @@
+## Adding new features
+
+This section includes advice on how to build new features for the project & what kind of process it includes. 
+
+* This is how we like people to add new features:
+  - Check in the issue tracker and make sure it's not already there
+  - Open a new issue asking presenting the feature
+  - Be aware that not all feature requests will be accepted, though we will do our best to accomodate
+* Here are some specifics on the coding style we prefer:
+  - We use [feross/standard](https://github.com/feross/standard) for JS style
+  - We use [CSScomb](http://csscomb.com/) for CSS styling (refer to `.csscomb.json` in the root of the project)
+* This is how you send your pull request:
+  - If you are already part of the sfbrigade team:
+    - Create a new `feature/<feature-name>` branch in the repo
+    - When ready, open a pull request into `edge`
+  - If you are not yet part of the team:
+    - Fork the repo
+    - make the desired changes, ensuring you fetch from upstream regularly
+    - When ready, open a pull request into `edge` on upstream
+  - Merge conflicts are the responsibility of the PR opener to resolve.
+* You should include the following tests:
+  - Unit - granular tests making sure the individual functions of your addition work properly. This will include a `*.tap.js` file
+* These are we hope you include in your pull request description:
+  - Make sure to list the feature additions, removals, bug fixes, etc.
+  - Please include any relevant screenshots if effecting the view
+
+Don’t get discouraged! We estimate that the response time from the
+maintainers is around: 24-48 hours
+
+# Bug triage
+
+This section explains how bug triaging is done for brigadehub. Help beginners by including examples to good bug reports and providing them questions they should look to answer. 
+
+* You can help report bugs by filing them here: https://github.com/sfbrigade/brigadehub/issues/new
+* You can look through the existing bugs here: https://github.com/sfbrigade/brigadehub/issues
+
+* Look at existing bugs and help us understand if
+** The bug is reproducible? Is it reproducible in other environments (browsers)? What are the steps to reproduce? 
+
+* You can close fixed bugs by testing old tickets to see if they are
+happening
+* You can remove duplicate bug reports
+
+# Documentation
+
+Code needs explanation, and sometimes those who know the code will have trouble explaining it to someone just getting into it. 
+
+* Help us with documentation here: 
+
+# Community 
+This section includes ideas on how non-developers can help with the project. Here's a few examples:
+
+* You can help us answer questions our users have here: 
+* You can help build and design our website here:
+* You can help write blog posts about the project by: 
+* You can help with newsletters and internal communications by: 
+
+* Create an example of the project in real world by building something or
+showing what others have built. 
+* Write about other people’s projects based on this project. Show how
+it’s used in daily life. Take screenshots and make videos!
+
+
+# Your first bugfix
+This section should help a person get started with their very first bug fix and thinking through the problem.
+
+* If you have further questions, contact:
+
+This contributing file template is from [contribute.md](http://contribute.md/).
+
+
 #### Before starting
 
 - Have the application [installed](https://github.com/sfbrigade/brigadehub/wiki/Development-Install) and running locally on your machine
@@ -8,31 +79,3 @@
 #### When you are ready to start
 
 This application has a lot of moving parts, and we're working hard to make sure those parts are fitting together nicely. If you have any questions, please don't hesitate to ask.
-
-If an issue is already assigned to someone, please make sure to check in with them either on slack or here on github before working on that, so as to prevent duplication of efforts.
-
-If you are working on a feature that is not currently listed in the GH issues list, make sure it falls within the alpha list at [#51](https://github.com/sfbrigade/brigadehub/issues/51), or check with @therebelrobot to see if it's already there. If not, open an issue for it before beginning work.
-
-When you begin working on a feature, assign the issue to yourself so others know you are working on it.
-
-Any features you want to work on should be done in a `feature/<feature-name>` branch, branched from the `edge` branch, where `<feature-name>` is a short description of the change (perhaps the issue title).
-
-#### When you are finished
-
-- Make sure to run `npm test` locally, and resolve any linting issues that may be present.
-- when ready to merge in, a PR should be opened from that branch into `edge`. This PR needs to be reviewed by at least 1 other person ***DO NOT MERGE YOUR OWN PRs***
-- You should be regularly `git merge edge`ing while you're working, so you have an up-to-date version you're working on. 
-- Any merge conflicts are primarily the responsibility of the PR opener to resolve. 
-- If what you are working on includes layout / styling changes, please include screenshots of the changes made (if you're on Mac, try using [Mac2Imgur](https://github.com/mileswd/mac2imgur). It's pretty rad.)
-
-To coordinate with the current team or for help in installing/running, join us on [SFBrigade Slack](http://c4a.me/cfsfslack) on the `#brigadehub` channel, or reach out to me on the `#sfbrigade` IRC channel on freenode.
-
-## Contribution Guidelines
-
-If something is unclear, confusing, or needs to be refactored, please let me know.
-Pull requests are always welcome, however, please open an issue before
-submitting a pull request. This project uses
-[feross/standard](https://github.com/feross/standard) with a
-few minor exceptions. If you are submitting a pull request that involves
-Jade templates, please make sure you are using *spaces*, not tabs. Please also ensure
-your styling matches the `.csscomb.json` file included with the project.
