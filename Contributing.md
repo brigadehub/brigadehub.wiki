@@ -45,15 +45,13 @@ happening
 
 Code needs explanation, and sometimes those who know the code will have trouble explaining it to someone just getting into it. 
 
-* Help us with documentation here: 
-
 # Community 
-This section includes ideas on how non-developers can help with the project. Here's a few examples:
 
-* You can help us answer questions our users have here: 
-* You can help build and design our website here:
-* You can help write blog posts about the project by: 
-* You can help with newsletters and internal communications by: 
+If you are a brigade that wants to help out with brigadehub, you can create a synced #brigadehub channel in Slack by going to the following link: https://slackline.io/shared_channels/mmigV0dcH_WpIfLnMA567g
+
+Most of our immediate conversations happen here. For more pressing matters, we try to set up Google Hangouts, and each week at SF Hack night, we set up a video Hangout for standup. Please let us know if you would like to join that.
+
+Otherwise, feel free to open a discussion via Github Issues, and we can get back to you soon! Here are some other things you can do to help out:
 
 * Create an example of the project in real world by building something or
 showing what others have built. 
