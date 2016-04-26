@@ -26,7 +26,42 @@ This section includes advice on how to build new features for the project & what
 
 Don’t get discouraged! We estimate that the response time from the
 maintainers is around: 24-48 hours
+### Default Commit Message Format
 
+This project adheres to the [AngularJS Commit Message Conventions](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#-git-commit-guidelines)
+
+Each commit message consists of a mandatory **header**, an optional **body** and an optional **footer**.  The header has a special
+format that includes a **type**, a **scope** and a **subject** ([full explanation](https://github.com/stevemao/conventional-changelog-angular/blob/master/convention.md)):
+
+```
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
+
+No worries if this format is new to you, try using [commitizen](https://github.com/commitizen/cz-cli) to streamline the commit messaging. This project checks message format on commit using [validate-commit-msg](https://github.com/kentcdodds/validate-commit-msg), so if your commit fails, please address the issues in the commit message and try committing again.
+
+#### Patch Release
+
+```
+fix(pencil): stop graphite breaking when too much pressure applied
+```
+
+#### ~~Minor~~ Feature Release
+
+```
+feat(pencil): add 'graphiteWidth' option
+```
+
+#### ~~Major~~ Breaking Release
+
+```
+perf(pencil): remove graphiteWidth option
+
+BREAKING CHANGE: The graphiteWidth option has been removed. The default graphite width of 10mm is always used for performance reason.
+```
 # Bug triage
 
 This section explains how bug triaging is done for brigadehub. Help beginners by including examples to good bug reports and providing them questions they should look to answer. 
