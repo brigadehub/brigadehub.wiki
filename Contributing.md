@@ -26,7 +26,26 @@ This section includes advice on how to build new features for the project & what
 
 Don’t get discouraged! We estimate that the response time from the
 maintainers is around: 24-48 hours
-### Default Commit Message Format
+
+### Branch Naming Format
+
+We use [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) for branch naming, which follows the following format:
+
+```
+<type>/<branch name>
+```
+
+`branch name` should be something describing the actions being taken in the branch, **not your username**. The following `types` are used in this project:
+
+- `release/`: For official releases
+- `hotfix/`: for making fixes off a previous release
+- `bugfix/`: for making fixes for a current bug
+- `feature/`: for adding features to the system
+- `docs/`: for making changes/updates to documentation
+
+These branch naming standards are being enforced on `precommit` via [`careful`](https://github.com/nijikokun/careful)
+
+### Commit Message Format
 
 This project adheres to the [AngularJS Commit Message Conventions](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#-git-commit-guidelines)
 
