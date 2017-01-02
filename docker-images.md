@@ -1,0 +1,1 @@
+this is a placeholder for beta release docker images. It will be expanded over the next couple weeks when they're fully released.
