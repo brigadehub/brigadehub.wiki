@@ -1,5 +1,0 @@
-Distro | Version | Github Location | Heroku Deploy | NPM | Docker Location
---- | --- | --- | --- | --- | ---
-Suite | 0.1.0 | [brigadehub@0.1.0]() | [![Brigadehub Suite Heroku Install](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fbrigadehub%2Fbrigadehub%2Ftree%2Fv0.1.0) | [brigadehub@0.1.0]() | 
-Admin Gateway | 0.1.0 | [admin-gateway@0.1.0]() | [![Brigadehub Suite Heroku Install](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fbrigadehub%2Fadmin-gateway%2Ftree%2Fv0.1.0) | [brigadehub-admin-gateway@0.1.0]() | 
-Mini | 0.1.0 | [mini@0.1.0]() | [![Brigadehub Suite Heroku Install](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fbrigadehub%2Fmini%2Ftree%2Fv0.1.0) | [brigadehub-mini@0.1.0]() |
