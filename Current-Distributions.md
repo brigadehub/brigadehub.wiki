@@ -1,3 +1,5 @@
+***Disclaimer:*** Brigadehub is still in **BETA**, and may have various bugs that require troubleshooting/hotfixes. By running this in production you are understanding and accepting this, and are stating that you are willing to work with the Brigadehub team to resolve them.
+
 Distro | Version | Github Location | Heroku Deploy | NPM | Docker Location
 --- | --- | --- | --- | --- | ---
 Suite | 0.1.2 | [brigadehub@0.1.2](https://github.com/brigadehub/brigadehub/tree/v0.1.2) | [![Brigadehub Suite Heroku Install](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fbrigadehub%2Fbrigadehub%2Ftree%2Fv0.1.2) | [brigadehub@0.1.2](https://npmjs.com/package/brigadehub) | [brigadehub/suite@v0.1.2](https://hub.docker.com/r/brigadehub/suite/tags/)
