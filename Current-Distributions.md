@@ -1,4 +1,4 @@
-***Disclaimer:*** Brigadehub is still in **BETA**, and may have various bugs that may affect the stability of the installation, and that require troubleshooting/hotfixes. By running this in production you are understanding and accepting this, and are stating that you are willing to work with the Brigadehub team to resolve them.
+***Disclaimer:*** Brigadehub is still in **BETA**, and may have various bugs that may affect the stability of the installation, and that require troubleshooting/hotfixes. By running this in production you are understanding and accepting this, and are stating that you are willing to work with the Brigadehub team to resolve them. This could include opening a Github issue when an issue arises, and/or retrieving logs from relevant locations for further diagnosis.
 
 Distro | Version | Github Location | Heroku Deploy | NPM | Docker Location
 --- | --- | --- | --- | --- | ---
