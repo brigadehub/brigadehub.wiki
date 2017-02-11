@@ -1,5 +1,7 @@
 beta versioning: `0.x.x`
 
+For an active breakdown of what's being worked on _right now_, check out Brigadehub's [Trello board](https://trello.com/b/e9XfECwx/brigadehub)
+
 #### Beta (Jan 25, 2017)
 
 We're expand out features to include user onboarding, project matching, and expanded themeability. This would include devops-easing functionality as well. Upgrades and security patches should be a regular occurrence.
