@@ -1,3 +1,5 @@
+For an introduction to the different distributions listed here, please refer to [Ways to Use](https://github.com/brigadehub/brigadehub#ways-to-use) in this repo's `README`
+
 Distro | Version | Github Location | Heroku Deploy | NPM | Docker Location
 --- | --- | --- | --- | --- | ---
 Suite | 0.1.3 | [brigadehub@0.1.3](https://github.com/brigadehub/brigadehub/tree/v0.1.3) | [![Brigadehub Suite Heroku Install](https://www.herokucdn.com/deploy/button.svg)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2Fbrigadehub%2Fbrigadehub%2Ftree%2Fv0.1.3) | [brigadehub@0.1.3](https://npmjs.com/package/brigadehub) | [brigadehub/suite@v0.1.3](https://hub.docker.com/r/brigadehub/suite/tags/)
