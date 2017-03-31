@@ -1,6 +1,6 @@
 # Deploying to Heroku
 ## Initial Deploy
-  * Clicking the 'Deploy to Heroku' button on the Readme.md is the fastest way to get up and running with BrigadeHub on heroku
+  * Clicking the 'Deploy to Heroku' button on the Readme.md is the fastest way to get up and running with Brigade Hub on Heroku
 
 ## Subsequent Deploying
   Once you have your Brigadehub up and running the next goal is to set yourself up to be able to deploy updates and customizations easily.  The first step of this is going to be forking the main brigadehub project to a personal or organizational repo that you control.  
