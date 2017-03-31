@@ -9,4 +9,11 @@ In order to create a customized theme for your public viewers you will have to f
 ## Deploy your app
 
 ## Make changes to your database
+* Open your Application's manage page in Heroku
+* Click on the 'mLab MongoDB' add on in your manage page to edit the Mongo instance for your application
+* Open the 'Brigades' collection by clicking on it
+* Click the little pencil icon to edit the record
+* In the "theme" record there will be a "public" property that is set to "c4sf", change "c4sf" to the last part of what you named your theme, "openSavannah" in our example.
+* Click "Save and Go Back"
+* Restart your dynos for the changes to take effect
 
