@@ -2,5 +2,11 @@ In order to create a customized theme for your public viewers you will have to f
 
 ## Forking the Theme Project
 
-## Pushing your project to NPM
+## Pushing your Project to NPM
+
+## Add your Theme as a Dependency
+
+## Deploy your app
+
+## Make changes to your database
 
