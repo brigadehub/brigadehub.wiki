@@ -8,6 +8,8 @@ In order to create a customized theme for your public viewers you will have to f
 * Follow [these instructions](https://docs.npmjs.com/getting-started/publishing-npm-packages) to publish your pacakage to NPM
 
 ## Add your Theme as a Dependency
+* In your forked brigadehub project open up the 'package.json' file
+* Add a dependency under "brigadehub-public-c4sf": "^0.3.15" that is your newly created npm package.  i.e. "brigadehub-public-opensavannah": "^0.3.15"
 
 ## Deploy your app
 
