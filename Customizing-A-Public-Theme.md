@@ -4,7 +4,7 @@ In order to create a customized theme for your public viewers you will have to f
 
 ## Pushing your Project to NPM
 * Open the package.json in your newly forked copy of the themes project
-* Edit the "name" from "brigadehub-public-c4sf" to a new name that will be unique to your group...i.e. "brigadehub-admin-openSavannah"
+* Edit the "name" from "brigadehub-public-c4sf" to a new name that will be unique to your group...i.e. "brigadehub-public-openSavannah"
 * Follow [these instructions](https://docs.npmjs.com/getting-started/publishing-npm-packages) to publish your pacakage to NPM
 
 ## Add your Theme as a Dependency
