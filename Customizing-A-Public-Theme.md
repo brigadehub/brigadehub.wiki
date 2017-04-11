@@ -20,5 +20,8 @@ In order to create a customized theme for your public viewers you will have to f
 * Click the little pencil icon to edit the record
 * In the "theme" record there will be a "public" property that is set to "c4sf", change "c4sf" to the last part of what you named your theme, "openSavannah" in our example.
 * Click "Save and Go Back"
-* Restart your dynos for the changes to take effect
+
+## Restart your Dynos for changes to take effect
+* In the upper right hand corner of the Heroku page click the 'More' button
+* Under this there should be a 'Restart all Dynos' option, choose this to restart your dynos
 
